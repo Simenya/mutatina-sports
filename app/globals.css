@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #001819;
+  --color-ink-800: #0d2425;
+  --color-ink-700: #15383a;
+  --color-brand: #098cff;
+  --color-brand-bright: #38b6ff;
+  --color-brand-soft: #e6f4ff;
+
+  --font-display: "Albert Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Albert Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  background: #fff;
+  color: #15383a;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Marquee used by the partners strip */
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.animate-marquee {
+  animation: marquee 32s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee { animation: none; }
+  html { scroll-behavior: auto; }
+}
+
+/* Thin rule used under section eyebrows */
+.eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 1.75rem;
+  height: 2px;
+  margin-right: 0.6rem;
+  vertical-align: middle;
+  background: currentColor;
+}
