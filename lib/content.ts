@@ -51,11 +51,12 @@ export const team = [
   },
 ];
 
+// Mutatina's own logo is deliberately not listed here — it is the host,
+// not a partner.
 export const partners = [
-  { name: 'Partner', logo: '/partners/partner-1.webp' },
-  { name: 'Partner', logo: '/partners/partner-2.webp' },
-  { name: 'Partner', logo: '/partners/partner-3.webp' },
-  { name: 'Partner', logo: '/partners/partner-4.png' },
+  { name: 'Football Club Tournament', logo: '/partners/partner-1.webp' },
+  { name: 'Partners 4Soccer', logo: '/partners/partner-3.webp' },
+  { name: 'Football Club', logo: '/partners/partner-4.png' },
 ];
 
 /** The 16 parish teams invited to the 3rd edition. */

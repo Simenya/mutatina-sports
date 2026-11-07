@@ -19,7 +19,9 @@ export default function Hero() {
       <div className="absolute inset-0 -z-10 bg-gradient-to-br from-ink via-ink/90 to-ink/70" />
       <div className="absolute -right-32 -top-32 -z-10 h-[32rem] w-[32rem] rounded-full bg-brand/20 blur-3xl" />
 
-      <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 py-20 sm:px-8 lg:grid-cols-[1.05fr_0.95fr] lg:py-28">
+      {/* Tighter top padding so the hero sits close under the navbar; the
+          larger bottom padding keeps the section visually balanced. */}
+      <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 pb-20 pt-8 sm:px-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14 lg:pb-28 lg:pt-12">
         <div>
           <p className="eyebrow text-sm font-bold uppercase tracking-[0.2em] text-brand-bright">
             Igniting Innovation
@@ -71,8 +73,8 @@ export default function Hero() {
         <div className="relative">
           <div className="relative aspect-4/5 overflow-hidden rounded-[2rem] border border-white/10 shadow-2xl shadow-black/50">
             <Image
-              src="/img/hero.webp"
-              alt="Mutatina Sports players on the pitch"
+              src="/img/hero-team.jpg"
+              alt="A parish team behind the Mutatina Cup banner before kickoff"
               fill
               priority
               sizes="(max-width: 1024px) 100vw, 45vw"

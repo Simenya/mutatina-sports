@@ -14,10 +14,33 @@ npm run dev
 
 Then open http://localhost:3000
 
+## Deploying
+
 ```bash
-npm run build   # production build
-npm start       # serve the production build
+npm run build
 ```
+
+This is configured as a **static export** (`output: 'export'`), so the build
+writes a self-contained `out/` folder of HTML, CSS, JS and images. There is no
+Node.js server — upload the *contents* of `out/` to any web host: shared
+hosting / cPanel, Apache, Nginx, GitHub Pages, Netlify, Vercel, S3.
+
+`npm start` does not apply in export mode. To preview the built output locally:
+
+```bash
+npx serve out
+```
+
+Notes:
+
+- `trailingSlash: true`, so pages emit as `blog/index.html` and the URL `/blog/`
+  resolves on plain static hosts without rewrite rules.
+- Images are `unoptimized` — with no server there is nothing to optimize on, so
+  files are served as-is from `public/`. Keep large images reasonably sized.
+- Adding anything request-time (Server Actions, Route Handlers, cookies,
+  middleware) would require dropping `output: 'export'` and hosting on a Node
+  runtime instead.
+- `out/` is gitignored; it is a build artifact, not source.
 
 ## Structure
 
