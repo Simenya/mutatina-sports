@@ -20,14 +20,6 @@ const nextConfig: NextConfig = {
   // enable Partial Prerendering, which requires a Node.js server to stream
   // the dynamic half and is rejected in export mode. Every route here is
   // fully static, so nothing is lost.
-  turbopack: {
-    rules: {
-      "*.css": {
-        loaders: ["@tailwindcss/turbopack"],
-        as: "*.css",
-      },
-    },
-  },
 };
 
 export default nextConfig;
