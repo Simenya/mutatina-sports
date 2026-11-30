@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { getPost, posts } from '@/lib/content';
+import { getPost, posts, site } from '@/lib/content';
 import PostCard from '@/components/PostCard';
 
 type Params = { params: Promise<{ slug: string }> };
@@ -18,7 +18,23 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   return {
     title: post.title,
     description: post.excerpt,
-    openGraph: { images: [post.cover] },
+    alternates: { canonical: `/blog/${post.slug}/` },
+    openGraph: {
+      type: 'article',
+      url: `/blog/${post.slug}/`,
+      title: post.title,
+      description: post.excerpt,
+      publishedTime: post.date,
+      section: post.categories[0],
+      tags: post.categories,
+      images: [{ url: post.cover, alt: post.title }],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: post.title,
+      description: post.excerpt,
+      images: [post.cover],
+    },
   };
 }
 
@@ -28,9 +44,29 @@ export default async function BlogPost({ params }: Params) {
   if (!post) notFound();
 
   const related = posts.filter((p) => p.slug !== post.slug).slice(0, 2);
+  const articleJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'BlogPosting',
+    headline: post.title,
+    description: post.excerpt,
+    image: `${site.url}${post.cover}`,
+    datePublished: post.date,
+    dateModified: post.date,
+    mainEntityOfPage: `${site.url}/blog/${post.slug}/`,
+    articleSection: post.categories,
+    inLanguage: 'en-UG',
+    author: { '@id': `${site.url}/#organization` },
+    publisher: { '@id': `${site.url}/#organization` },
+  };
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(articleJsonLd).replace(/</g, '\\u003c'),
+        }}
+      />
       {/* Header */}
       <section className="relative isolate overflow-hidden bg-ink py-16 text-white lg:py-24">
         <Image

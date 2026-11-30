@@ -6,6 +6,14 @@ export const metadata: Metadata = {
   title: 'Blog',
   description:
     'Tournament reports, parish rivalries and news from the Mutatina Sports Development Foundation.',
+  alternates: { canonical: '/blog/' },
+  openGraph: {
+    type: 'website',
+    url: '/blog/',
+    title: 'Mutatina Sports Blog',
+    description:
+      'Tournament reports, community stories and football news from the Mutatina Cup in Sheema North.',
+  },
 };
 
 export default function BlogIndex() {

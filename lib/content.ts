@@ -22,6 +22,8 @@ export type Block =
 export const site = {
   name: 'Mutatina Sports',
   legalName: 'Mutatina Sports Development Foundation',
+  url: 'https://mutatina-sports.org',
+  email: 'info@mutatinasports.org',
   tagline: 'Transforming lives through the power of sports!',
   mission:
     'At Mutatina Sports Development Foundation, we believe in the transformative power of sports to bring communities together and drive positive change.',

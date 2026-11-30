@@ -35,14 +35,12 @@ export default function Footer() {
       <div className="mx-auto max-w-7xl px-5 py-16 sm:px-8 lg:py-20">
         <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr_1fr_1.3fr]">
           <div>
-            {/* White-wordmark variant: the default logo's text is black and
-                would disappear against the dark footer. */}
             <Image
-              src="/img/logo-light.png"
-              alt={site.legalName}
-              width={230}
-              height={50}
-              className="h-10 w-auto"
+              src="/img/logo-white.webp"
+              alt={`${site.legalName} logo`}
+              width={512}
+              height={512}
+              className="h-16 w-16 object-contain"
             />
             <p className="mt-6 max-w-sm text-sm leading-relaxed text-white/60">
               {site.mission}
