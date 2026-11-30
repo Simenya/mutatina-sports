@@ -98,10 +98,10 @@ export default function Cup() {
             </div>
 
             <Link
-              href="/blog/will-you-be-the-next-champion"
+              href="/blog/mutatina-cup-edition-3"
               className="inline-flex items-center gap-2 rounded-full bg-brand px-8 py-4 text-sm font-bold uppercase tracking-wide text-white shadow-xl shadow-brand/25 transition hover:bg-brand-bright"
             >
-              Enter the 3rd Edition
+              Read the 3rd Edition
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" className="h-4 w-4">
                 <path d="M5 12h14M13 6l6 6-6 6" strokeLinecap="round" strokeLinejoin="round" />
               </svg>

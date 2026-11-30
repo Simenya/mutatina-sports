@@ -71,8 +71,6 @@ export default async function BlogPost({ params }: Params) {
 
           <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm font-semibold uppercase tracking-wide text-white/50">
             <time dateTime={post.date}>{post.dateLabel}</time>
-            <span aria-hidden>·</span>
-            <span>{post.readingTime}</span>
           </div>
         </div>
       </section>

@@ -8,7 +8,6 @@ export type Post = {
   dateLabel: string;
   categories: string[];
   cover: string;
-  readingTime: string;
   /** Rich body: array of blocks so we can render without dangerouslySetInnerHTML. */
   body: Block[];
 };
@@ -95,7 +94,6 @@ export const posts: Post[] = [
     dateLabel: 'February 6, 2025',
     categories: ['Spotlight', 'Tournaments'],
     cover: '/blog/edition-1-cover.png',
-    readingTime: '4 min read',
     body: [
       { type: 'h', text: 'The Hoof and Glory: Kanyeganyegye Parish Claims Inaugural MUTATINA Cup!' },
       {
@@ -149,7 +147,6 @@ export const posts: Post[] = [
     dateLabel: 'July 18, 2024',
     categories: ['Tournaments'],
     cover: '/blog/edition-2-cover.webp',
-    readingTime: '4 min read',
     body: [
       { type: 'h', text: 'Kabutsye Parish Claims Redemption in Dramatic Second Edition!' },
       {
@@ -196,61 +193,71 @@ export const posts: Post[] = [
     ],
   },
   {
-    slug: 'will-you-be-the-next-champion',
-    title: 'Will You Be the Next Champion?',
+    slug: 'mutatina-cup-edition-3',
+    title: 'Mutatina Cup Edition 3',
     excerpt:
-      'The Mutatina Cup heats up for the 3rd edition. Fifteen parish teams are invited to battle for the bull trophy, medals and individual honours.',
-    date: '2023-07-18',
-    dateLabel: 'July 18, 2023',
-    categories: ['Tournaments'],
-    cover: '/blog/edition-3-cover.webp',
-    readingTime: '3 min read',
+      'Lugazi Parish completes a memorable tournament run, defeating Kashanjure 1–0 in the final as Sheema North celebrates football, community and emerging talent.',
+    date: '2026-01-11',
+    dateLabel: 'January 11, 2026',
+    categories: ['Spotlight', 'Tournaments'],
+    cover: '/blog/edition-3-match.jpg',
     body: [
-      { type: 'h', text: 'Mutatina Cup Heats Up for the 3rd Edition' },
+      { type: 'h', text: 'Lugazi Parish Crowned Champion' },
       {
         type: 'p',
-        text: 'Get ready for another exciting chapter in the Mutatina Cup saga! The 3rd edition of this highly anticipated football tournament is upon us, bringing together the best parish teams in the region to battle it out for glory.',
+        text: 'The Mutatina Cup brought Sheema North together once again for a spirited inter-parish football tournament at Kabutsye Primary School. Parish pride, emerging talent and a lively crowd set the stage for a decisive final day on 11 January 2026.',
       },
-      { type: 'h', text: 'Calling All Football Powerhouses!' },
       {
         type: 'p',
-        text: 'We’re inviting the following parish teams to vie for the coveted bull trophy and bragging rights:',
+        text: 'Four teams reached the final day: Kabutsye, Kashanjure, Kanyeganyegye and Lugazi. With a place in the final at stake, both semifinals were settled by a single goal.',
       },
-      { type: 'list', items: parishTeams },
-      { type: 'h', text: 'Past Editions: A Legacy of Drama and Excellence' },
       {
-        type: 'p',
-        text: 'The Mutatina Cup has already witnessed two thrilling editions, each filled with nail-biting matches and exceptional displays of sportsmanship. Let’s reminisce about the past champions:',
+        type: 'img',
+        src: '/blog/edition-3-match.jpg',
+        alt: 'Players compete for the ball during the Mutatina Cup',
       },
+      { type: 'h', text: 'The Road to the Final' },
       {
         type: 'list',
         items: [
-          '1st Edition: Kanyeganyegye Parish Team emerged victorious, with Kabutsiye Parish Team as the 1st Runner-Up.',
-          '2nd Edition: Kabutsiye Parish Team turned the tables, claiming the championship title after a dramatic penalty shootout against Kashanjure Parish Team.',
+          'Semifinal 1: Kashanjure Parish defeated Kabutsye Parish 1–0.',
+          'Semifinal 2: Lugazi Parish defeated Kanyeganyegye Parish 1–0.',
+          'Final: Lugazi Parish defeated Kashanjure Parish 1–0.',
         ],
       },
       {
         type: 'p',
-        text: 'These past tournaments also saw individual brilliance shine through, with players like Amanya Daniel (Golden Ball, 1st Edition), Nasasiira Badru (Golden Glove, both Editions), Tecno (Golden Boot, 1st Edition), Brian Nyabwina (Golden Boot, 2nd Edition), and Wilfred (Golden Ball, 2nd Edition) leaving their mark on the competition.',
+        text: 'The final delivered the anticipated mountain derby between Kashanjure and Lugazi. In another close contest, Lugazi found the decisive goal and protected its lead to secure a 1–0 victory and the parish’s first Mutatina Cup title.',
       },
-      { type: 'h', text: 'Will You Be the Next Champion?' },
+      { type: 'h', text: 'A Community Celebration' },
       {
         type: 'p',
-        text: 'The 3rd edition promises to be even bigger and better. Are you ready to showcase your team’s skills and vie for the ultimate prize? Here’s what awaits the champions:',
-      },
-      {
-        type: 'list',
-        items: [
-          'The Coveted Bull Trophy: A symbol of victory and regional pride.',
-          'Medals: A mark of your team’s dedication and excellence.',
-          'The 1st runner-up team will also be celebrated with a goat and medals.',
-        ],
+        text: 'The tournament was about more than the final score. Supporters gathered to celebrate local football, while community leaders and clergy encouraged the young people representing their parishes. Their presence reinforced the Cup’s purpose: developing talent and strengthening connections across Sheema North.',
       },
       {
         type: 'p',
-        text: 'But wait, there’s more! Outstanding individual performances will be recognized with Golden Ball, Golden Glove, and Golden Boot awards.',
+        text: 'Special guests included Rev. Herbert Nturanabo of Kigarama Church of Uganda; Hon. Dr. Eliodah Tumwesigye; a representative of Hon. Adrine Katusiime; Hon. Twijukye Jemima Buhanda; Hon. Nkwemerire Robert; host Hon. Katushabe Jenipher; and Kabutsye Bataka Primary School head teacher Byabwenu Denis.',
       },
-      { type: 'h', text: 'Join the Mutatina Cup Legacy!' },
+      { type: 'h', text: 'Talent Beyond the Tournament' },
+      {
+        type: 'p',
+        text: 'The competition also created a pathway for players to keep developing. A Sheema North Select side was formed after the tournament and later earned a 1–1 draw against Igara West FC at Light Secondary School Playground on 7 February 2026.',
+      },
+      {
+        type: 'img',
+        src: '/blog/edition-3-team.jpg',
+        alt: 'The Sheema North Select football team before a match',
+      },
+      {
+        type: 'p',
+        text: 'That next step captured the lasting value of the Mutatina Cup: giving local players meaningful competition, identifying promising talent and creating opportunities beyond a single tournament weekend.',
+      },
+      {
+        type: 'quote',
+        text: 'Congratulations to Lugazi Parish Team on a well-deserved first victory after a phenomenal performance on the field.',
+        author: 'Mutatina Sports Development Foundation',
+        role: 'Sheema North',
+      },
     ],
   },
 ];
@@ -263,7 +270,7 @@ export function getPost(slug: string) {
 export const honours = [
   { edition: '1st Edition', champion: 'Kanyeganyegye Parish', runnerUp: 'Kabutsye Parish', final: '0–0 (pens)' },
   { edition: '2nd Edition', champion: 'Kabutsye Parish', runnerUp: 'Kashanjure Parish', final: '1–1 (5–4 pens)' },
-  { edition: '3rd Edition', champion: 'To be decided', runnerUp: '—', final: '—' },
+  { edition: '3rd Edition', champion: 'Lugazi Parish', runnerUp: 'Kashanjure Parish', final: '1–0' },
 ];
 
 export const awards = [

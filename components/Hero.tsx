@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { site, stats } from '@/lib/content';
+import { site } from '@/lib/content';
 
 export default function Hero() {
   return (
@@ -53,21 +53,6 @@ export default function Hero() {
             </Link>
           </div>
 
-          <dl className="mt-14 grid max-w-lg grid-cols-2 gap-x-6 gap-y-7 sm:grid-cols-4">
-            {stats.map((stat) => (
-              <div key={stat.label}>
-                <dt className="sr-only">{stat.label}</dt>
-                <dd>
-                  <span className="block text-4xl font-black text-brand-bright">
-                    {stat.value}
-                  </span>
-                  <span className="mt-1 block text-xs font-semibold uppercase tracking-widest text-white/50">
-                    {stat.label}
-                  </span>
-                </dd>
-              </div>
-            ))}
-          </dl>
         </div>
 
         <div className="relative">
@@ -91,7 +76,7 @@ export default function Hero() {
               className="h-10 w-10"
             />
             <p className="mt-3 text-sm font-semibold leading-snug text-white">
-              16 parishes. One bull trophy.
+              16 parishes. One Mission.
             </p>
           </div>
         </div>
