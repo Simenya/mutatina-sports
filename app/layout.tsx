@@ -54,10 +54,10 @@ export const metadata: Metadata = {
       'Developing youth football talent and bringing communities together through the Mutatina Cup in Sheema North, Uganda.',
     images: [
       {
-        url: '/img/hero-wide.webp',
-        width: 1920,
-        height: 960,
-        alt: 'Mutatina Sports community football in Sheema North',
+        url: '/img/mutatina-awards.png',
+        width: 1152,
+        height: 768,
+        alt: 'Mutatina Cup award winners displaying their medals',
       },
     ],
   },
@@ -66,7 +66,7 @@ export const metadata: Metadata = {
     title: `${site.name} | Developing Football Talent in Sheema North`,
     description:
       'Developing youth football talent and bringing communities together through the Mutatina Cup.',
-    images: ['/img/hero-wide.webp'],
+    images: ['/img/mutatina-awards.png'],
   },
 };
 
@@ -78,7 +78,7 @@ const organizationJsonLd = {
   alternateName: site.name,
   url: `${site.url}/`,
   logo: `${site.url}/img/logo-white.webp`,
-  image: `${site.url}/img/hero-wide.webp`,
+  image: `${site.url}/img/mutatina-awards.png`,
   description: site.mission,
   email: site.email,
   sport: 'Football',

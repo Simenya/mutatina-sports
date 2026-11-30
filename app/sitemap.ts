@@ -15,7 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: latestPostDate,
       changeFrequency: 'monthly',
       priority: 1,
-      images: [`${site.url}/img/hero-wide.webp`],
+      images: [`${site.url}/img/mutatina-awards.png`],
     },
     {
       url: `${site.url}/blog/`,

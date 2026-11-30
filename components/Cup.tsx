@@ -22,10 +22,10 @@ export default function Cup() {
               turns out every year to watch.
             </p>
 
-            <div className="relative mt-10 aspect-square max-w-sm overflow-hidden rounded-[2rem] border border-white/10">
+            <div className="relative mt-10 aspect-[3/2] max-w-md overflow-hidden rounded-[2rem] border border-white/10">
               <Image
-                src="/img/cup.webp"
-                alt="The Mutatina Cup bull trophy"
+                src="/img/mutatina-awards.png"
+                alt="Mutatina Cup award winners displaying their medals"
                 fill
                 sizes="(max-width: 1024px) 100vw, 36vw"
                 className="object-cover"
