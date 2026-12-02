@@ -31,7 +31,7 @@ export default function About() {
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <div className="grid items-center gap-14 lg:grid-cols-2">
           <div className="relative">
-            <div className="relative aspect-5/4 overflow-hidden rounded-[2rem] shadow-xl">
+            <div className="relative aspect-3/2 overflow-hidden rounded-[2rem] shadow-xl">
               <Image
                 src="/img/mut256.webp"
                 alt="Mutatina Sports community football"

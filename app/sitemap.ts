@@ -1,21 +1,30 @@
 import type { MetadataRoute } from 'next';
-import { posts, site } from '@/lib/content';
+import { posts, site, team } from '@/lib/content';
 
 export const dynamic = 'force-static';
 
 export default function sitemap(): MetadataRoute.Sitemap {
+  const siteLastModified = '2026-12-03';
   const latestPostDate = posts.reduce(
     (latest, post) => (post.date > latest ? post.date : latest),
     posts[0]?.date ?? '2026-01-11'
   );
+  const teamImages = team.map((member) => `${site.url}${member.image}`);
 
   return [
     {
       url: `${site.url}/`,
-      lastModified: latestPostDate,
+      lastModified: siteLastModified,
       changeFrequency: 'monthly',
       priority: 1,
-      images: [`${site.url}/img/mutatina-awards.png`],
+      images: [`${site.url}/img/mut256.webp`],
+    },
+    {
+      url: `${site.url}/team/`,
+      lastModified: siteLastModified,
+      changeFrequency: 'yearly',
+      priority: 0.7,
+      images: teamImages,
     },
     {
       url: `${site.url}/blog/`,

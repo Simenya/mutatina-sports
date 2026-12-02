@@ -9,7 +9,7 @@ const nav = [
   { label: 'Home', href: '/' },
   { label: 'About Us', href: '/#about' },
   { label: 'The Cup', href: '/#cup' },
-  { label: 'Team', href: '/#team' },
+  { label: 'Team', href: '/team' },
   { label: 'Blog', href: '/blog' },
 ];
 

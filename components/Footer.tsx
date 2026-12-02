@@ -5,7 +5,7 @@ import { posts, site } from '@/lib/content';
 const quickLinks = [
   { label: 'Our Blog', href: '/blog' },
   { label: 'Our Mission', href: '/#about' },
-  { label: 'Our Team', href: '/#team' },
+  { label: 'Our Team', href: '/team' },
   { label: 'The Cup', href: '/#cup' },
 ];
 

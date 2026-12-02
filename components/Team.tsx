@@ -9,9 +9,9 @@ export default function Team() {
           <p className="eyebrow text-sm font-bold uppercase tracking-[0.2em] text-brand">
             Our Team
           </p>
-          <h2 className="mt-5 text-4xl font-black uppercase leading-tight tracking-tight text-ink sm:text-5xl">
+          <h1 className="mt-5 text-4xl font-black uppercase leading-tight tracking-tight text-ink sm:text-5xl">
             Meet our team
-          </h2>
+          </h1>
           <p className="mt-5 text-lg text-ink-700/70">
             Driving impact across every parish we play in.
           </p>
