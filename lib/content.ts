@@ -81,7 +81,7 @@ export const parishTeams = [
 
 export const stats = [
   { value: '16', label: 'Parish teams' },
-  { value: '3', label: 'Cup editions' },
+  { value: '4', label: 'Cup editions' },
   { value: '3', label: 'Days of football' },
   { value: '1', label: 'Bull trophy' },
 ];
@@ -121,7 +121,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: 'Amanya Daniel’s splendid dribbling and goal-scoring earned him the Golden Ball accolade, while Tecno’s consistent performance throughout the tournament secured him the Golden Boot award.',
+        text: 'Amanya Daniel of Kabutsye earned the Golden Ball accolade, while Brian Nyabwina of Kanyeganyegye secured the Golden Boot for his consistent goal-scoring throughout the tournament.',
       },
       {
         type: 'p',
@@ -169,7 +169,7 @@ export const posts: Post[] = [
       },
       {
         type: 'p',
-        text: 'While Kabutsye celebrated their redemption story, Kashanjure deserved immense credit for their impressive run to the finals. The individual accolades also reflected the tournament’s high level of competition. Wilfred from Kashanjure Parish took home the "Golden Ball" for his outstanding dribbling and goal-scoring prowess. Kabutsye’s resolute defense was once again anchored by Nasasiira Badru, who earned the well-deserved "Golden Glove" award. Brian Nyabwina of Kanyeganyegye, despite his team’s early exit, secured the "Golden Boot" for his consistent goal-scoring throughout the tournament.',
+        text: 'While Kabutsye celebrated their redemption story, Kashanjure deserved immense credit for their impressive run to the final. The individual accolades also reflected the tournament’s high level of competition. Wilfred of Kashanjure Parish took home the Golden Ball, Amanya Dickson of Kashanjure earned the Golden Boot, and Nasasira Badru received the Golden Glove.',
       },
       {
         type: 'p',
@@ -195,27 +195,27 @@ export const posts: Post[] = [
     ],
   },
   {
-    slug: 'mutatina-cup-edition-3',
-    title: 'Mutatina Cup Edition 3',
+    slug: 'mutatina-cup-edition-4',
+    title: 'Mutatina Cup Edition 4',
     excerpt:
-      'Lugazi Parish completes a memorable tournament run, defeating Kashanjure 1–0 in the final as Sheema North celebrates football, community and emerging talent.',
+      'Rugazi Parish completes a memorable tournament run, defeating Kashanjure 1–0 in the final as Sheema North celebrates football, community and emerging talent.',
     date: '2026-01-11',
     dateLabel: 'January 11, 2026',
     categories: ['Spotlight', 'Tournaments'],
-    cover: '/blog/edition-3-match.jpg',
+    cover: '/blog/edition-4-match.jpg',
     body: [
-      { type: 'h', text: 'Lugazi Parish Crowned Champion' },
+      { type: 'h', text: 'Rugazi Parish Crowned Champion' },
       {
         type: 'p',
         text: 'The Mutatina Cup brought Sheema North together once again for a spirited inter-parish football tournament at Kabutsye Primary School. Parish pride, emerging talent and a lively crowd set the stage for a decisive final day on 11 January 2026.',
       },
       {
         type: 'p',
-        text: 'Four teams reached the final day: Kabutsye, Kashanjure, Kanyeganyegye and Lugazi. With a place in the final at stake, both semifinals were settled by a single goal.',
+        text: 'Four teams reached the final day: Kabutsye, Kashanjure, Kanyeganyegye and Rugazi. With a place in the final at stake, both semifinals were settled by a single goal.',
       },
       {
         type: 'img',
-        src: '/blog/edition-3-match.jpg',
+        src: '/blog/edition-4-match.jpg',
         alt: 'Players compete for the ball during the Mutatina Cup',
       },
       { type: 'h', text: 'The Road to the Final' },
@@ -223,13 +223,13 @@ export const posts: Post[] = [
         type: 'list',
         items: [
           'Semifinal 1: Kashanjure Parish defeated Kabutsye Parish 1–0.',
-          'Semifinal 2: Lugazi Parish defeated Kanyeganyegye Parish 1–0.',
-          'Final: Lugazi Parish defeated Kashanjure Parish 1–0.',
+          'Semifinal 2: Rugazi Parish defeated Kanyeganyegye Parish 1–0.',
+          'Final: Rugazi Parish defeated Kashanjure Parish 1–0.',
         ],
       },
       {
         type: 'p',
-        text: 'The final delivered the anticipated mountain derby between Kashanjure and Lugazi. In another close contest, Lugazi found the decisive goal and protected its lead to secure a 1–0 victory and the parish’s first Mutatina Cup title.',
+        text: 'The final delivered the anticipated mountain derby between Kashanjure and Rugazi. In another close contest, Rugazi found the decisive goal and protected its lead to secure a 1–0 victory and the parish’s first Mutatina Cup title.',
       },
       { type: 'h', text: 'A Community Celebration' },
       {
@@ -247,7 +247,7 @@ export const posts: Post[] = [
       },
       {
         type: 'img',
-        src: '/blog/edition-3-team.jpg',
+        src: '/blog/edition-4-team.jpg',
         alt: 'The Sheema North Select football team before a match',
       },
       {
@@ -256,7 +256,7 @@ export const posts: Post[] = [
       },
       {
         type: 'quote',
-        text: 'Congratulations to Lugazi Parish Team on a well-deserved first victory after a phenomenal performance on the field.',
+        text: 'Congratulations to Rugazi Parish Team on a well-deserved first victory after a phenomenal performance on the field.',
         author: 'Mutatina Sports Development Foundation',
         role: 'Sheema North',
       },
@@ -268,15 +268,40 @@ export function getPost(slug: string) {
   return posts.find((p) => p.slug === slug);
 }
 
-/** Honours roll assembled from the three published tournament reports. */
+/** Honours roll for all four editions of the Mutatina Cup. */
 export const honours = [
   { edition: '1st Edition', champion: 'Kanyeganyegye Parish', runnerUp: 'Kabutsye Parish', final: '0–0 (pens)' },
   { edition: '2nd Edition', champion: 'Kabutsye Parish', runnerUp: 'Kashanjure Parish', final: '1–1 (5–4 pens)' },
-  { edition: '3rd Edition', champion: 'Lugazi Parish', runnerUp: 'Kashanjure Parish', final: '1–0' },
+  { edition: '3rd Edition', champion: 'Kanyeganyegye Parish', runnerUp: 'Kashanjure Parish', final: '—' },
+  { edition: '4th Edition', champion: 'Rugazi Parish', runnerUp: 'Kashanjure Parish', final: '1–0' },
 ];
 
 export const awards = [
-  { award: 'Golden Ball', first: 'Amanya Daniel', second: 'Wilfred (Kashanjure)' },
-  { award: 'Golden Boot', first: 'Tecno', second: 'Brian Nyabwina (Kanyeganyegye)' },
-  { award: 'Golden Glove', first: 'Nasasiira Badru', second: 'Nasasiira Badru (Kabutsye)' },
+  {
+    award: 'Golden Ball',
+    winners: [
+      { edition: '1st Edition', winner: 'Amanya Daniel (Kabutsye)' },
+      { edition: '2nd Edition', winner: 'Wilfred (Kashanjure)' },
+      { edition: '3rd Edition', winner: 'Brian Kamusiime (Kanyeganyegye)' },
+      { edition: '4th Edition', winner: 'Mugisha Godfrey (Kashanjure)' },
+    ],
+  },
+  {
+    award: 'Golden Boot',
+    winners: [
+      { edition: '1st Edition', winner: 'Brian Nyabwina (Kanyeganyegye)' },
+      { edition: '2nd Edition', winner: 'Amanya Dickson (Kashanjure)' },
+      { edition: '3rd Edition', winner: 'Tecno (Kanyeganyegye)' },
+      { edition: '4th Edition', winner: 'Bekunda Shafq & Amanya Dickson' },
+    ],
+  },
+  {
+    award: 'Golden Glove',
+    winners: [
+      { edition: '1st Edition', winner: 'Nasasira Badru' },
+      { edition: '2nd Edition', winner: 'Nasasira Badru' },
+      { edition: '3rd Edition', winner: 'Akatukwatsa Casbert (Kashanjure)' },
+      { edition: '4th Edition', winner: 'Akankunda Prosper (Rugazi)' },
+    ],
+  },
 ];

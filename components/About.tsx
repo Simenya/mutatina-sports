@@ -41,7 +41,7 @@ export default function About() {
               />
             </div>
             <div className="absolute -right-4 -bottom-6 hidden rounded-2xl bg-brand px-7 py-6 text-white shadow-xl lg:block">
-              <span className="block text-4xl font-black leading-none">3</span>
+              <span className="block text-4xl font-black leading-none">4</span>
               <span className="mt-1 block text-xs font-bold uppercase tracking-widest">
                 Editions played
               </span>

@@ -17,9 +17,8 @@ export default function Cup() {
               The Mutatina Cup
             </h2>
             <p className="mt-6 text-lg leading-relaxed text-white/70">
-              Sixteen parish teams. Three days of football. One bull trophy that
-              has already changed hands twice on penalties — and a region that
-              turns out every year to watch.
+              Sixteen parish teams. Four editions of football. One bull trophy —
+              and a region that turns out every year to watch.
             </p>
 
             <div className="relative mt-10 aspect-[3/2] max-w-md overflow-hidden rounded-[2rem] border border-white/10">
@@ -80,28 +79,24 @@ export default function Cup() {
                     {a.award}
                   </h4>
                   <dl className="mt-4 space-y-3 text-sm">
-                    <div>
-                      <dt className="text-xs uppercase tracking-wide text-white/40">
-                        1st Edition
-                      </dt>
-                      <dd className="font-semibold text-white">{a.first}</dd>
-                    </div>
-                    <div>
-                      <dt className="text-xs uppercase tracking-wide text-white/40">
-                        2nd Edition
-                      </dt>
-                      <dd className="font-semibold text-white">{a.second}</dd>
-                    </div>
+                    {a.winners.map((winner) => (
+                      <div key={winner.edition}>
+                        <dt className="text-xs uppercase tracking-wide text-white/40">
+                          {winner.edition}
+                        </dt>
+                        <dd className="font-semibold text-white">{winner.winner}</dd>
+                      </div>
+                    ))}
                   </dl>
                 </div>
               ))}
             </div>
 
             <Link
-              href="/blog/mutatina-cup-edition-3"
+              href="/blog/mutatina-cup-edition-4"
               className="inline-flex items-center gap-2 rounded-full bg-brand px-8 py-4 text-sm font-bold uppercase tracking-wide text-white shadow-xl shadow-brand/25 transition hover:bg-brand-bright"
             >
-              Read the 3rd Edition
+              Read the 4th Edition
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" className="h-4 w-4">
                 <path d="M5 12h14M13 6l6 6-6 6" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
