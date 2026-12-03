@@ -55,9 +55,11 @@ export default function PostCard({
         </p>
 
         <div className="mt-6 flex flex-wrap items-center justify-between gap-x-4 gap-y-2 border-t border-ink/5 pt-5 text-xs font-semibold uppercase tracking-wide text-ink-700/45">
-          <span className="flex items-center gap-2">
-            <time dateTime={post.date}>{post.dateLabel}</time>
-          </span>
+          {post.date && post.dateLabel ? (
+            <span className="flex items-center gap-2">
+              <time dateTime={post.date}>{post.dateLabel}</time>
+            </span>
+          ) : null}
 
           {/* Visual affordance only — the stretched link above handles the click. */}
           <span

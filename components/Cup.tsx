@@ -17,8 +17,11 @@ export default function Cup() {
               The Mutatina Cup
             </h2>
             <p className="mt-6 text-lg leading-relaxed text-white/70">
-              Sixteen parish teams. Four editions of football. One bull trophy —
-              and a region that turns out every year to watch.
+              Since 2022, the Mutatina Cup has turned parish football into Sheema
+              North’s loudest celebration of talent and community. Sixteen teams
+              arrive with one mission, fearless football and one bull trophy on
+              the line. Every whistle writes a new story; every edition gives the
+              next generation a bigger stage.
             </p>
 
             <div className="relative mt-10 aspect-[3/2] max-w-md overflow-hidden rounded-[2rem] border border-white/10">

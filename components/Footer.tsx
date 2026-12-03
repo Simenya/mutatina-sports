@@ -106,9 +106,11 @@ export default function Footer() {
                       <span className="block text-sm font-semibold leading-snug text-white/90 transition group-hover:text-brand-bright">
                         {post.title}
                       </span>
-                      <span className="mt-1 block text-xs text-white/50">
-                        {post.dateLabel}
-                      </span>
+                      {post.dateLabel ? (
+                        <span className="mt-1 block text-xs text-white/50">
+                          {post.dateLabel}
+                        </span>
+                      ) : null}
                     </span>
                   </Link>
                 </li>

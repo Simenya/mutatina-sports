@@ -3,6 +3,10 @@ import { posts } from '@/lib/content';
 import PostCard from './PostCard';
 
 export default function News() {
+  const latestPosts = [...posts]
+    .sort((a, b) => (b.date ?? '').localeCompare(a.date ?? ''))
+    .slice(0, 3);
+
   return (
     <section id="news" className="bg-white py-20 lg:py-28">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
@@ -28,7 +32,7 @@ export default function News() {
         </div>
 
         <div className="mt-14 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
-          {posts.map((post) => (
+          {latestPosts.map((post) => (
             <PostCard key={post.slug} post={post} />
           ))}
         </div>

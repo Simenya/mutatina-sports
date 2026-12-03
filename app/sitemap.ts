@@ -6,7 +6,8 @@ export const dynamic = 'force-static';
 export default function sitemap(): MetadataRoute.Sitemap {
   const siteLastModified = '2026-12-03';
   const latestPostDate = posts.reduce(
-    (latest, post) => (post.date > latest ? post.date : latest),
+    (latest, post) =>
+      post.date && post.date > latest ? post.date : latest,
     posts[0]?.date ?? '2026-01-11'
   );
   const teamImages = team.map((member) => `${site.url}${member.image}`);
@@ -34,7 +35,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     ...posts.map((post) => ({
       url: `${site.url}/blog/${post.slug}/`,
-      lastModified: post.date,
+      lastModified: post.date ?? siteLastModified,
       changeFrequency: 'yearly' as const,
       priority: 0.7,
       images: [`${site.url}${post.cover}`],

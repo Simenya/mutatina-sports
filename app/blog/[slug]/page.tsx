@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
       url: `/blog/${post.slug}/`,
       title: post.title,
       description: post.excerpt,
-      publishedTime: post.date,
+      ...(post.date ? { publishedTime: post.date } : {}),
       section: post.categories[0],
       tags: post.categories,
       images: [{ url: post.cover, alt: post.title }],
@@ -50,8 +50,9 @@ export default async function BlogPost({ params }: Params) {
     headline: post.title,
     description: post.excerpt,
     image: `${site.url}${post.cover}`,
-    datePublished: post.date,
-    dateModified: post.date,
+    ...(post.date
+      ? { datePublished: post.date, dateModified: post.date }
+      : {}),
     mainEntityOfPage: `${site.url}/blog/${post.slug}/`,
     articleSection: post.categories,
     inLanguage: 'en-UG',
@@ -105,9 +106,11 @@ export default async function BlogPost({ params }: Params) {
             {post.title}
           </h1>
 
-          <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm font-semibold uppercase tracking-wide text-white/50">
-            <time dateTime={post.date}>{post.dateLabel}</time>
-          </div>
+          {post.date && post.dateLabel ? (
+            <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm font-semibold uppercase tracking-wide text-white/50">
+              <time dateTime={post.date}>{post.dateLabel}</time>
+            </div>
+          ) : null}
         </div>
       </section>
 

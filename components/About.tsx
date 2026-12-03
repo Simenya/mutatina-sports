@@ -30,7 +30,7 @@ export default function About() {
     <section id="about" className="bg-white py-20 lg:py-28">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <div className="grid items-center gap-14 lg:grid-cols-2">
-          <div className="relative">
+          <div>
             <div className="relative aspect-3/2 overflow-hidden rounded-[2rem] shadow-xl">
               <Image
                 src="/img/mut256.webp"
@@ -39,12 +39,6 @@ export default function About() {
                 sizes="(max-width: 1024px) 100vw, 48vw"
                 className="object-cover"
               />
-            </div>
-            <div className="absolute -right-4 -bottom-6 hidden rounded-2xl bg-brand px-7 py-6 text-white shadow-xl lg:block">
-              <span className="block text-4xl font-black leading-none">4</span>
-              <span className="mt-1 block text-xs font-bold uppercase tracking-widest">
-                Editions played
-              </span>
             </div>
           </div>
 

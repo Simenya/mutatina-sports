@@ -4,8 +4,8 @@ export type Post = {
   slug: string;
   title: string;
   excerpt: string;
-  date: string;          // ISO
-  dateLabel: string;
+  date?: string;          // ISO when the publication date is known
+  dateLabel?: string;
   categories: string[];
   cover: string;
   /** Rich body: array of blocks so we can render without dangerouslySetInnerHTML. */
@@ -148,7 +148,7 @@ export const posts: Post[] = [
     date: '2024-07-18',
     dateLabel: 'July 18, 2024',
     categories: ['Tournaments'],
-    cover: '/blog/edition-2-cover.webp',
+    cover: '/blog/edition-2-team.webp',
     body: [
       { type: 'h', text: 'Kabutsye Parish Claims Redemption in Dramatic Second Edition!' },
       {
@@ -162,6 +162,11 @@ export const posts: Post[] = [
       {
         type: 'p',
         text: 'The other semifinal saw Kakiindo Parish challenge Kashanjure Parish. Kashanjure displayed a dominant performance, securing a convincing 2-0 victory and booking their place in the final.',
+      },
+      {
+        type: 'img',
+        src: '/blog/edition-2-team.webp',
+        alt: 'A parish football team gathers during the Mutatina Cup second edition',
       },
       {
         type: 'p',
@@ -191,6 +196,39 @@ export const posts: Post[] = [
         text: 'What a community-building event! From the shared cheers to the friendly rivalries, the tournament reminded us of the power of sports to bring people together. Plus, who can resist the excitement that football can bring?',
         author: 'William Musoke',
         role: 'Nyakambu Parish',
+      },
+    ],
+  },
+  {
+    slug: 'mutatina-cup-edition-3',
+    title: 'Mutatina Cup Edition 3',
+    excerpt:
+      'Kanyeganyegye Parish returned to the top in the third edition, with Kashanjure finishing as runner-up in another memorable Mutatina Cup.',
+    categories: ['Tournaments'],
+    cover: '/blog/edition-3-cover.webp',
+    body: [
+      { type: 'h', text: 'Kanyeganyegye Parish Crowned Champion Again' },
+      {
+        type: 'p',
+        text: 'The third edition of the Mutatina Cup added another chapter to Sheema North’s growing football story. Parish teams came together once again to compete, develop local talent and celebrate the community through sport.',
+      },
+      { type: 'h', text: 'A Familiar Rivalry at the Top' },
+      {
+        type: 'p',
+        text: 'Kanyeganyegye Parish returned to the summit as third-edition champion. Kashanjure Parish completed another strong tournament and finished as runner-up.',
+      },
+      { type: 'h', text: 'Third-Edition Individual Honours' },
+      {
+        type: 'list',
+        items: [
+          'Golden Ball: Brian Kamusiime (Kanyeganyegye).',
+          'Golden Boot: Tecno (Kanyeganyegye).',
+          'Golden Glove: Akatukwatsa Casbert (Kashanjure).',
+        ],
+      },
+      {
+        type: 'p',
+        text: 'Beyond the honours, the edition continued the Mutatina Cup mission of giving players meaningful competition and bringing the parishes of Sheema North together.',
       },
     ],
   },
@@ -259,6 +297,52 @@ export const posts: Post[] = [
         text: 'Congratulations to Rugazi Parish Team on a well-deserved first victory after a phenomenal performance on the field.',
         author: 'Mutatina Sports Development Foundation',
         role: 'Sheema North',
+      },
+    ],
+  },
+  {
+    slug: 'talent-beyond-the-tournament',
+    title: 'Talent Beyond the Tournament',
+    excerpt:
+      'Players selected after the Mutatina Cup formed Sheema North Select and carried the competition’s development mission into a 1–1 friendly with Igara West FC.',
+    date: '2026-02-07',
+    dateLabel: 'February 7, 2026',
+    categories: ['Spotlight', 'Development'],
+    cover: '/blog/edition-4-team.jpg',
+    body: [
+      { type: 'h', text: 'From Parish Football to Sheema North Select' },
+      {
+        type: 'p',
+        text: 'The Mutatina Cup did not end with the final whistle. After the tournament, a selection of standout players was brought together to represent the wider community as Sheema North Select.',
+      },
+      {
+        type: 'img',
+        src: '/blog/edition-4-team.jpg',
+        alt: 'The Sheema North Select football team before a match',
+      },
+      { type: 'h', text: 'A Competitive First Test' },
+      {
+        type: 'p',
+        text: 'Sheema North Select faced Igara West FC at Light Secondary School Playground on 7 February 2026. The friendly finished 1–1, giving the selected players another valuable opportunity to compete together beyond their parish teams.',
+      },
+      { type: 'h', text: 'A Pathway for Local Players' },
+      {
+        type: 'p',
+        text: 'The Select side shows what can grow from a community tournament: promising players are identified, challenged at a higher level and given a pathway to keep developing after the Cup.',
+      },
+      { type: 'h', text: 'The Journey Continues' },
+      {
+        type: 'p',
+        text: 'The Western Region Uganda Cup preliminary fixtures placed Sheema North Select FC against Bwizibwera United FC at Kabutsye Playground at 3:00 PM on 3 December 2026—another stage for local players to represent their community and keep progressing.',
+      },
+      {
+        type: 'img',
+        src: '/blog/western-region-fixtures.webp',
+        alt: 'Western Region Uganda Cup preliminary round fixtures featuring Sheema North Select FC',
+      },
+      {
+        type: 'p',
+        text: 'That continuing journey is central to the Mutatina Sports Development Foundation’s commitment to developing talent across Sheema North.',
       },
     ],
   },
